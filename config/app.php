@@ -15,9 +15,9 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'Laravel'),
+    'name' => env('APP_NAME', 'Real Estate Suite'),
 
-    'currency' => env('APP_CURRENCY', 'USD'),
+    'currency' => env('APP_CURRENCY_CODE') ?: env('APP_CURRENCY', 'USD'),
 
     'property_reference_prefix' => env('PROPERTY_REFERENCE_PREFIX', 'RE'),
 
